@@ -1,0 +1,9 @@
+type Query {
+    getUserDetailById(uuid: String!): User
+}
+
+type User {
+    uuid: String!
+    username: String!
+    email: String!
+}
